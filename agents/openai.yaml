@@ -1,0 +1,4 @@
+interface:
+  display_name: "动画商业 IP 开发部"
+  short_description: "1个总监加9位专家，按需完成动画IP研究、定位、角色设计与独立验证"
+  default_prompt: "使用 $animation-ip-studio，从项目简报开始组建本次动画 IP 开发小组。"

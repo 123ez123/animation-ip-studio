@@ -1,0 +1,10 @@
+# Python 运行缓存，不属于技能源码。
+__pycache__/
+*.py[cod]
+
+# macOS Finder 生成的本地文件。
+.DS_Store
+
+# 本地安装、构建和测试会在源码目录外生成，不提交到仓库。
+*.skill
+*_IP开发/
