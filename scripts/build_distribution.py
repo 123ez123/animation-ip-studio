@@ -21,6 +21,7 @@ MERGE_ORDER = [
     "references/best-practice-sources.md",
     "references/templates-scorecards.md",
     "references/virtual-test-cases.md",
+    "references/executive-brief.md",
 ]
 
 
